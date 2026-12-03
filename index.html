@@ -1,101 +1,100 @@
-<style>
-  .click-card {
-    display: block;
-    max-width: 420px;
-    margin: 20px auto;
-    border-radius: 14px;
-    overflow: hidden;
-    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
-  }
-  .click-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 10px 28px rgba(0,0,0,0.3);
-  }
-  .click-card img {
-    display: block;
-    width: 100%;
-    height: auto;
-  }
-</style>
 
-<a class="click-card"
-   href="https://auctionr.org/4/1db8b0ce64367f1912990fe2fe5445fb"
-   target="_blank"
-   rel="noopener noreferrer sponsored">
-  <img src="<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Professional Image Display</title>
+    <title>Professional Image Display</title>
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+    <meta name="description" content="View high-quality images in a clean, professional image gallery.">
 
-body {
-    font-family: Arial, sans-serif;
-    background: #f4f6f9;
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 25px;
-}
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-.image-container {
-    width: 100%;
-    max-width: 1000px;
-    background: #ffffff;
-    padding: 15px;
-    border-radius: 18px;
-    box-shadow: 0 10px 35px rgba(0,0,0,0.12);
-    overflow: hidden;
-}
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f6fa;
+            min-height: 100vh;
+            padding: 25px 15px;
+        }
 
-.image-container img {
-    display: block;
-    width: 100%;
-    height: auto;
-    object-fit: contain;
-    border-radius: 12px;
-    transition: transform 0.4s ease;
-}
+        .main-container {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+        }
 
-.image-container img:hover {
-    transform: scale(1.02);
-}
+        .image-card {
+            display: block;
+            width: 100%;
+            background: #ffffff;
+            padding: 12px;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+            text-decoration: none;
+            transition: transform 0.3s ease,
+                        box-shadow 0.3s ease;
+        }
 
-@media (max-width: 600px) {
-    body {
-        padding: 12px;
-    }
+        .image-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 14px 35px rgba(0, 0, 0, 0.16);
+        }
 
-    .image-container {
-        padding: 8px;
-        border-radius: 12px;
-    }
-}
-</style>
+        .image-card img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            object-fit: contain;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 12px 10px;
+            }
+
+            .image-card {
+                padding: 7px;
+                border-radius: 13px;
+            }
+
+            .image-card img {
+                border-radius: 9px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-<div class="image-container">
-    <img
-        src="ffe8e78643db5ff10459a777efab861c.jpg"
-        alt="Professional high quality image"
-        loading="lazy"
-        decoding="async"
-    >
-</div>
+    <main class="main-container">
+
+        <a
+            class="image-card"
+            href="https://auctionr.org/4/1db8b0ce64367f1912990fe2fe5445fb"
+            target="_blank"
+            rel="noopener noreferrer sponsored"
+            aria-label="Open linked website"
+        >
+
+            <img
+                src="ffe8e78643db5ff10459a777efab861c.jpg"
+                alt="Professional high quality image"
+                loading="eager"
+                fetchpriority="high"
+                decoding="async"
+            >
+
+        </a>
+
+    </main>
 
 </body>
 </html>
-  " alt="Image description">
-</a>
